@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Mood Font Finder - 분위기 폰트 추천</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700&family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>나의 PPT 분위기 폰트 추천 앱 ✨</h1>
+        
+        <div class="input-panel">
+            <h2>1. 원하는 분위기를 선택하세요.</h2>
+            <div id="keyword-buttons">
+                <button data-mood="Simple" class="mood-btn" onclick="recommendFonts('Simple')">깔끔함</button>
+                <button data-mood="Formal" class="mood-btn" onclick="recommendFonts('Formal')">격식</button>
+                <button data-mood="Fun" class="mood-btn" onclick="recommendFonts('Fun')">발랄함</button>
+            </div>
+        </div>
+
+        <div class="output-panel">
+            <h2>2. 추천 폰트와 색상 조합</h2>
+            <div id="recommendation-result">
+                버튼을 눌러 추천을 시작하세요!
+            </div>
+            
+            <div class="preview-area">
+                <h3 id="preview-heading">추천 폰트 제목 미리보기</h3>
+                <p id="preview-body">
+                    이곳에 폰트와 색상이 적용된 본문 텍스트가 표시됩니다.
+                </p>
+                <button class="save-btn" onclick="saveHistory()">✨ 이 조합 저장하기</button>
+            </div>
+        </div>
+
+        <div class="history-panel">
+            <h2>3. 나의 저장 목록</h2>
+            <ul id="history-list">
+                </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
